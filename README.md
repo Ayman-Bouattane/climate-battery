@@ -39,7 +39,7 @@ Temperature rose by 0.23 °C per decade over 1950–2025 (95% interval 0.17 to 0
 
 Vegetation stayed below normal every year from 2022 to 2025. The signal comes from satellite images alone, with no rainfall data.
 
-*MODIS NDVI, as a z-score against the same fortnight of the reference period. "National row" is the whole country weighted by area, so the Sahara counts for more. 2026 covers January to August only.*
+*MODIS NDVI, as a z-score against the same fortnight of the reference period. 2026 covers January to August only.*
 
 ### Irrigation is not where the cropland is
 
@@ -58,18 +58,6 @@ Between 2000 and 2022, irrigated cropland grew by 11% nationally and built-up la
 Splitting PM2.5 into its two parts separates Saharan dust, which changes from year to year, from the rest, which has risen slowly since 2003.
 
 *CAMS model values, weighted by population. They weren't checked against Moroccan stations.*
-
-### By province
-
-![Extra days above 35 °C a year, 2016–2025 against 1961–1990, and SPEI-12 drought index in 2023, by province](images/map-climate.png)
-
-Hot days increased most inland: Fquih Ben Salah and Khouribga gained more than 30 days above 35 °C a year, while Midelt and the Strait of Gibraltar coast gained about one. In 2023, 32 of the 75 provinces were in extreme drought (SPEI below −2), with the worst values in the Rif.
-
-![Irrigated share of cropland in 2022, and population change between the 2014 and 2024 censuses, by province](images/map-land-people.png)
-
-Irrigation is concentrated in the Gharb, the Tadla and the oases of the south-east. Between the censuses, 22 provinces lost people, Rabat among them (−11%), while Nouaceur and Médiouna, on the edge of Casablanca, doubled.
-
-*75 provinces, ERA5-Land, GLC-FCS30D and RGPH 2014/2024. The maps are pictures only: the boundary files aren't published.*
 
 ## Problems I had to solve
 
